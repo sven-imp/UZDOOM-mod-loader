@@ -1,13 +1,16 @@
 # UZDOOM-mod-loader
-simple mod loader for UZDOOM
+Simple GTK mod loader for UZDoom.
 
+## Supported platforms
 
-shit is vibe coded so it's not perfect
+- Linux
+- Windows (requires GTK 3 runtime)
 
-made with deepseek ai
+## Usage
 
+1. Select the UZDoom executable (`uzdoom`, `UZDoom.exe`, or an AppImage).
+2. Select an IWAD file.
+3. Add one or more mod files using the file picker, or enter paths separated by `;`.
+4. Click **Launch UZDoom**.
 
-
-
-
-I honestly don't know what I'm doing
+On Linux, the loader adds the owner execute bit to a selected executable if it is missing.
